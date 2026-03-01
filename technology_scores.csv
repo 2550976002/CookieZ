@@ -1,0 +1,7 @@
+technology_topic,case_type,doc_count,source_diversity,growth_score,cross_source_score,readiness_score,city_relevance_score,impact_proxy_score,underattention_score,persistence_score,total_score,one_line_reason
+Broad Digital Twin,current,51,4,4.5,4.8,4.9,4.7,,5,2.0,4.31,"51 docs, 4 source types"
+Infrastructure Digital Twin,current,40,2,5,2.2,4.5,5,,5,3.5,4.22,"40 docs, 2 source types"
+AI Water Leak Detection,current,50,1,4.5,1.0,5,5,,5,1.5,3.52,"50 docs, 1 source types"
+V2G,current,50,1,2.6,1.0,4.0,5,,5,4.5,3.41,"50 docs, 1 source types"
+Automated Drone Inspection,current,12,1,2.1,1.0,3.8,5,,5,5,3.32,"12 docs, 1 source types"
+Urban Flood Forecasting,current,19,1,1.7,1.0,3.6,5,,5,5,3.21,"19 docs, 1 source types"
